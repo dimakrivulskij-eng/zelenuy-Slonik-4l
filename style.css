@@ -1,0 +1,33 @@
+html {
+  height: 100%;
+  background: 100
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+h1 {
+  color: #185228;
+}
+h2 {
+ 
+  color: #cfffdb;
+   text-align: center;
+}
+ul {
+  color: #cfffdb;
+}
+body {
+  background: url("https://github.com/dimakrivulskij-eng/fjtj-zelenuy-slonik/blob/main/5458724690022047885.jpg?raw=true") center / cover no-repeat fixed;
+  min-height: 100vh;
+}
+body, h1, h2, h3, p, span, a, button {
+  font-family: 'Segoe UI', sans-serif !important;
+}
+img {
+  border: none;
+  border-radius: 15px;
+  /* Кольорова підсвітка замість темної тіні */
+  box-shadow: 0 0 20px #cacbcc; 
+  transition: 0.3s;
+}
+ img:hover {
+  box-shadow: 0 0 35px #cacbcc, 0 0 20px #cacbcc;
+}
